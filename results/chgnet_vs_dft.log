@@ -1,0 +1,50 @@
+CHGNet v0.3.0 initialized with 412,525 parameters
+CHGNet will run on cpu
+{'defect': 'MgO_Va_O1', 'cell_atoms': 64, 'crop_atoms': 56, 'dft_rms_move_A': 0.0117, 'chgnet_rms_move_A': 0.0078, 'rms_error_A': 0.012, 'error_ratio': 1.028, 'chgnet_steps': 8, 'seconds': 9.5}
+{'defect': 'CaO_Va_O1', 'cell_atoms': 64, 'crop_atoms': 32, 'dft_rms_move_A': 0.0276, 'chgnet_rms_move_A': 0.0534, 'rms_error_A': 0.0429, 'error_ratio': 1.552, 'chgnet_steps': 14, 'seconds': 3.3}
+{'defect': 'SrO_Va_O1', 'cell_atoms': 64, 'crop_atoms': 26, 'dft_rms_move_A': 0.0354, 'chgnet_rms_move_A': 0.0575, 'rms_error_A': 0.0353, 'error_ratio': 0.998, 'chgnet_steps': 16, 'seconds': 3.3}
+{'defect': 'BaO_Va_O1', 'cell_atoms': 64, 'crop_atoms': 26, 'dft_rms_move_A': 0.0663, 'chgnet_rms_move_A': 0.0725, 'rms_error_A': 0.0196, 'error_ratio': 0.296, 'chgnet_steps': 17, 'seconds': 2.4}
+BeO_Va_O1: 300 atoms, skipped (limit 130)
+{'defect': 'Li2O_Va_O1', 'cell_atoms': 96, 'crop_atoms': 50, 'dft_rms_move_A': 0.0348, 'chgnet_rms_move_A': 0.0867, 'rms_error_A': 0.0587, 'error_ratio': 1.687, 'chgnet_steps': 31, 'seconds': 19.9}
+{'defect': 'K2O_Va_O1', 'cell_atoms': 96, 'crop_atoms': 20, 'dft_rms_move_A': 0.129, 'chgnet_rms_move_A': 0.1302, 'rms_error_A': 0.0212, 'error_ratio': 0.165, 'chgnet_steps': 22, 'seconds': 5.5}
+ZnO_Va_O1: 300 atoms, skipped (limit 130)
+{'defect': 'SnO2_Va_O1', 'cell_atoms': 72, 'crop_atoms': 42, 'dft_rms_move_A': 0.025, 'chgnet_rms_move_A': 0.0412, 'rms_error_A': 0.0418, 'error_ratio': 1.67, 'chgnet_steps': 31, 'seconds': 12.7}
+TiO2_Va_O1: 144 atoms, skipped (limit 130)
+TiO2_Va_O2: 144 atoms, skipped (limit 130)
+TiO2_Va_O3: 144 atoms, skipped (limit 130)
+TiO2_Va_O4: 144 atoms, skipped (limit 130)
+Al2O3_Va_O1: 270 atoms, skipped (limit 130)
+Ga2O3_Va_O1: 160 atoms, skipped (limit 130)
+Ga2O3_Va_O2: 160 atoms, skipped (limit 130)
+Ga2O3_Va_O3: 160 atoms, skipped (limit 130)
+SiO2_Va_O1: 216 atoms, skipped (limit 130)
+{'defect': 'GeO2_Va_O1', 'cell_atoms': 72, 'crop_atoms': 37, 'dft_rms_move_A': 0.1325, 'chgnet_rms_move_A': 0.236, 'rms_error_A': 0.3322, 'error_ratio': 2.507, 'chgnet_steps': 81, 'seconds': 21.9}
+{'defect': 'ZrO2_Va_O1', 'cell_atoms': 96, 'crop_atoms': 42, 'dft_rms_move_A': 0.0283, 'chgnet_rms_move_A': 0.0905, 'rms_error_A': 0.0749, 'error_ratio': 2.648, 'chgnet_steps': 38, 'seconds': 20.3}
+{'defect': 'ZrO2_Va_O2', 'cell_atoms': 96, 'crop_atoms': 42, 'dft_rms_move_A': 0.0217, 'chgnet_rms_move_A': 0.1174, 'rms_error_A': 0.1128, 'error_ratio': 5.19, 'chgnet_steps': 45, 'seconds': 23.4}
+HfO2_Va_O1: 324 atoms, skipped (limit 130)
+HfO2_Va_O2: 324 atoms, skipped (limit 130)
+{'defect': 'Ta2O5_Va_O1', 'cell_atoms': 126, 'crop_atoms': 41, 'dft_rms_move_A': 0.1159, 'chgnet_rms_move_A': 0.1183, 'rms_error_A': 0.107, 'error_ratio': 0.923, 'chgnet_steps': 50, 'seconds': 28.4}
+{'defect': 'Ta2O5_Va_O2', 'cell_atoms': 126, 'crop_atoms': 35, 'dft_rms_move_A': 0.0984, 'chgnet_rms_move_A': 0.0957, 'rms_error_A': 0.053, 'error_ratio': 0.539, 'chgnet_steps': 39, 'seconds': 21.1}
+{'defect': 'Ta2O5_Va_O3', 'cell_atoms': 126, 'crop_atoms': 44, 'dft_rms_move_A': 0.1483, 'chgnet_rms_move_A': 0.1275, 'rms_error_A': 0.0567, 'error_ratio': 0.382, 'chgnet_steps': 48, 'seconds': 26.4}
+{'defect': 'Sb2O3_Va_O1', 'cell_atoms': 80, 'crop_atoms': 30, 'dft_rms_move_A': 0.1068, 'chgnet_rms_move_A': 0.1403, 'rms_error_A': 0.2131, 'error_ratio': 1.996, 'chgnet_steps': 34, 'seconds': 9.7}
+{'defect': 'Sb2O3_Va_O2', 'cell_atoms': 80, 'crop_atoms': 32, 'dft_rms_move_A': 0.0912, 'chgnet_rms_move_A': 0.1238, 'rms_error_A': 0.1749, 'error_ratio': 1.919, 'chgnet_steps': 34, 'seconds': 9.6}
+Sb2O5_Va_O1: 252 atoms, skipped (limit 130)
+Sb2O5_Va_O2: 252 atoms, skipped (limit 130)
+Sb2O5_Va_O3: 252 atoms, skipped (limit 130)
+Bi2O3_Va_O1: 240 atoms, skipped (limit 130)
+Bi2O3_Va_O2: 240 atoms, skipped (limit 130)
+Bi2O3_Va_O3: 240 atoms, skipped (limit 130)
+As2O3_Va_O1: 480 atoms, skipped (limit 130)
+As2O3_Va_O2: 480 atoms, skipped (limit 130)
+As2O3_Va_O3: 480 atoms, skipped (limit 130)
+{'defect': 'B2O3_Va_O1', 'cell_atoms': 60, 'crop_atoms': 57, 'dft_rms_move_A': 0.1443, 'chgnet_rms_move_A': 0.1644, 'rms_error_A': 0.0415, 'error_ratio': 0.287, 'chgnet_steps': 54, 'seconds': 18.2}
+{'defect': 'B2O3_Va_O2', 'cell_atoms': 60, 'crop_atoms': 56, 'dft_rms_move_A': 0.1745, 'chgnet_rms_move_A': 0.1657, 'rms_error_A': 0.0363, 'error_ratio': 0.208, 'chgnet_steps': 49, 'seconds': 17.0}
+HgO_Va_O1: 360 atoms, skipped (limit 130)
+{'defect': 'PtO2_Va_O1', 'cell_atoms': 72, 'crop_atoms': 44, 'dft_rms_move_A': 0.0302, 'chgnet_rms_move_A': 0.0343, 'rms_error_A': 0.0268, 'error_ratio': 0.888, 'chgnet_steps': 24, 'seconds': 14.7}
+{'defect': 'Au2O3_Va_O1', 'cell_atoms': 120, 'crop_atoms': 34, 'dft_rms_move_A': 0.0685, 'chgnet_rms_move_A': 0.0568, 'rms_error_A': 0.0595, 'error_ratio': 0.869, 'chgnet_steps': 28, 'seconds': 15.5}
+{'defect': 'Au2O3_Va_O2', 'cell_atoms': 120, 'crop_atoms': 39, 'dft_rms_move_A': 0.096, 'chgnet_rms_move_A': 0.058, 'rms_error_A': 0.0919, 'error_ratio': 0.957, 'chgnet_steps': 40, 'seconds': 21.1}
+Cs2O_Va_O1: 225 atoms, skipped (limit 130)
+{'defect': 'Rb2O_Va_O1', 'cell_atoms': 96, 'crop_atoms': 20, 'dft_rms_move_A': 0.1288, 'chgnet_rms_move_A': 0.1075, 'rms_error_A': 0.0717, 'error_ratio': 0.556, 'chgnet_steps': 10, 'seconds': 2.2}
+Tl2O_Va_O1: 450 atoms, skipped (limit 130)
+
+21 vacancies; median error ratio 0.96, 12 of 21 below 1

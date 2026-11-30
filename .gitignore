@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# large or third-party data lives outside the repo
+data/
+*.tar.gz
+*.pcl
+*.ckpt
+*.pt

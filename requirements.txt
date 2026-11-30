@@ -1,0 +1,15 @@
+numpy
+pymatgen
+pytest
+torch
+torch_geometric
+pytorch_lightning
+hydra-core
+omegaconf
+einops
+p_tqdm
+smact
+matminer
+pyxtal
+chgnet
+mace-torch
